@@ -272,3 +272,4 @@ python -m unittest discover -s tests
 # mazen-wagih-selim-projects
 # mazen-wagih-selim-projects
 # mazen-wagih-selim-projects
+# projects
