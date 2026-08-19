@@ -1,0 +1,27 @@
+{
+  "embedding_model": "BAAI/bge-base-en-v1.5",
+  "chunk_method": "recursive",
+  "chunk_size": 800,
+  "chunk_overlap": 80,
+  "k": 5,
+  "data_dir": "D:\\Drafts\\Projects\\hackathon\\fainal\\data",
+  "persist_dir": "D:\\Drafts\\Projects\\hackathon\\fainal\\chroma\\indexes\\20260819T092424Z",
+  "num_pdfs": 11,
+  "num_pages": 372,
+  "num_chunks": 1455,
+  "sources": [
+    "document_1.pdf",
+    "document_10.pdf",
+    "document_12.pdf",
+    "document_2.pdf",
+    "document_3.pdf",
+    "document_4.pdf",
+    "document_5.pdf",
+    "document_6.pdf",
+    "document_7.pdf",
+    "document_8.pdf",
+    "document_9.pdf"
+  ],
+  "collection_name": "rag_documents",
+  "updated_at": "2026-08-19T10:19:52.956744+00:00"
+}

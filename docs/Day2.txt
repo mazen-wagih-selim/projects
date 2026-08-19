@@ -1,0 +1,744 @@
+[
+
+DAY 2
+RETRIEVAL OPTIMIZATION
+AI Clinical Decision Support Lite Hackathon — Curriculum Track
+
+Prepared by the Instant Day 2 SME Council
+
+]
+
+THE COUNCIL BEHIND THIS SESSION
+
+Designed by Three Specialists,
+Delivered as One Session
+[
+
+01
+
+]
+
+[
+
+02
+
+]
+
+[
+
+03
+
+Information Retrieval &
+Search Ranking Specialist
+
+Embedding Evaluation
+Specialist
+
+Explainability &
+UX Advisor
+
+Lead Trainer — Day 2
+
+Content Advisor
+
+Technical Advisor
+
+Owns semantic search, top-k tuning, and
+ranking quality.
+
+Designs test sets and scoring for model
+comparison.
+
+Ensures retrieved evidence is visible before
+generation.
+
+DAY 2 · AI CLINICAL DECISION SUPPORT LITE HACKATHON
+
+]
+
+01
+
+T O D AY ' S S T R U C T U R E
+
+6 Hours On-Site: Tune, Then Prove It
+10:00 – 13:30
+
+14:30 – 18:00
+
+TRAINING BLOCK
+
+COMPETITION BLOCK
+
+3.5 hours
+
+3.5 hours
+
+Four guided modules on search fundamentals, tuning,
+evaluation, and explainability.
+
+Teams tune retrieval, benchmark embedding models, and
+expose retrieved evidence.
+
+DAY 2 · AI CLINICAL DECISION SUPPORT LITE HACKATHON
+
+02
+
+LEARNING OBJECTIVES
+
+By 01:00, Every Team Can:
+1
+
+Explain how semantic search ranks chunks using vector similarity
+
+2
+
+Choose a defensible top-k value for a clinical query
+
+3
+
+Run a chunk-size / overlap experiment and read the results
+
+4
+
+Compute Retrieval Precision@k on a small test set
+
+5
+
+Compare at least two embedding models with evidence, not guesswork
+
+6
+
+Surface retrieved chunks to the user before generation
+
+DAY 2 · AI CLINICAL DECISION SUPPORT LITE HACKATHON
+
+03
+
+MANAGING YOUR LAB TIME
+
+Today's Lab Is Timeboxed
+Three tasks, strict slots. Timeboxing keeps every team moving through all three instead of over-polishing one.
+
+60 min
+
+45 min
+
+30 min
+
+Test-Set Construction
+
+Chunk / Model Tuning
+
+Explainability Panel Design
+
+DAY 2 · AI CLINICAL DECISION SUPPORT LITE HACKATHON
+
+04
+
+[
+
+MODULE 0
+
+Recap & Today's Goal
+
+]
+
+From “it runs” to “it's provably good”
+
+DAY 2 · AI CLINICAL DECISION SUPPORT LITE HACKATHON
+
+05
+
+MODULE 0 — RECAP
+
+What You Walked In With
+A parsed source
+
+A chunking strategy
+
+A vector index
+
+1–2 clinical guidelines, structure preserved
+
+Fixed-size, section-aware, or hierarchical
+
+Embedded chunks with
+document/section/page metadata
+
+What's missing: proof that any of it actually retrieves the right thing.
+
+DAY 2 · AI CLINICAL DECISION SUPPORT LITE HACKATHON
+
+06
+
+MODULE 0 — THE GOAL
+
+An Index That Runs Isn't an Index That Works
+Yesterday you built a pipeline. Today you make it defensible: tuned search parameters, a benchmarked embedding model, and
+full transparency into what gets retrieved and why.
+
+01
+
+02
+
+03
+
+04
+
+Search
+Fundamentals
+
+Chunk & Overlap
+Tuning
+
+Model
+Benchmarking
+
+Explainability
+
+→
+
+DAY 2 · AI CLINICAL DECISION SUPPORT LITE HACKATHON
+
+→
+
+→
+
+07
+
+[
+
+MODULE 1
+
+Semantic Search Fundamentals
+
+]
+
+How a vector index turns a question into ranked evidence
+
+DAY 2 · AI CLINICAL DECISION SUPPORT LITE HACKATHON
+
+08
+
+MODULE 1 — THE MECHANICS
+
+From Question to Ranked Evidence
+1
+
+2
+
+3
+
+Embed the Query
+
+Compare Vectors
+
+Rank & Return
+
+The clinician's question is converted into the
+same vector space as your chunks
+
+Similarity is measured between the query
+vector and every indexed chunk
+
+The top-k most similar chunks are returned,
+most relevant first
+
+DAY 2 · AI CLINICAL DECISION SUPPORT LITE HACKATHON
+
+09
+
+M O D U L E 1 — T H E M AT H , B R I E F LY
+
+Measuring “Closeness” in Meaning
+Cosine similarity measures the angle between two vectors — not their
+length. Two chunks about the same clinical concept point in a similar
+direction in vector space, even if one is longer than the other.
+
+[
+
+Rule of Thumb
+
+]
+
+Similar meaning,
+not similar wording.
+Score range: -1 to 1
+In practice, most relevant clinical chunks score 0.7 – 0.95
+“First-line treatment for hypertension” and “initial therapy for high
+blood pressure” should score close together, even with zero shared
+keywords.
+
+DAY 2 · AI CLINICAL DECISION SUPPORT LITE HACKATHON
+
+10
+
+MODULE 1 — TUNING K
+
+Why k Is Your First Real Decision
+k value
+
+Effect
+
+Risk
+
+Too low (k=1–2)
+
+Very focused context
+
+Misses relevant evidence in other sections
+
+Balanced (k=3–5)
+
+Good coverage, manageable context
+
+Usually the right starting point
+
+Too high (k=10+)
+
+Broad coverage
+
+Dilutes context, invites contradictory or irrelevant chunks
+
+Start at k=4 today, then adjust based on your Precision@k results this afternoon.
+
+DAY 2 · AI CLINICAL DECISION SUPPORT LITE HACKATHON
+
+11
+
+MODULE 1 — A TRADE-OFF TO REMEMBER
+
+Accuracy Isn't Free — Watch the Clock and the Bill
+Advanced techniques like reranking and hybrid search can meaningfully improve retrieval accuracy — but they add response latency
+and cost. In healthcare, a slower system isn't just an inconvenience; it can affect whether a clinician actually uses the tool in the
+moment.
+
+[
+
+]
+Before adding reranking or hybrid search, ask:
+is the accuracy gain worth the added latency?
+
+DAY 2 · AI CLINICAL DECISION SUPPORT LITE HACKATHON
+
+12
+
+[
+
+MODULE 2
+
+Chunk Size & Overlap Tuning
+
+]
+
+The same chunking decision from Day 1 — now backed by numbers
+
+DAY 2 · AI CLINICAL DECISION SUPPORT LITE HACKATHON
+
+13
+
+MODULE 2 — THE TRADE-OFF
+
+Neither Extreme Wins
+Chunks Too Small
+—
+
+—
+
+—
+
+Loses surrounding context
+
+Fragments a single recommendation across chunks
+
+More chunks to search = more noise
+
+DAY 2 · AI CLINICAL DECISION SUPPORT LITE HACKATHON
+
+Chunks Too Large
+—
+
+—
+
+—
+
+Dilutes relevance — one chunk covers too many topics
+
+Wastes context window on irrelevant text
+
+Harder to cite a precise page/section
+
+14
+
+MODULE 2 — HANDS-ON METHOD
+
+Design a Simple Ablation Experiment
+You don't need a research lab to test chunk parameters — you need three configurations, five test queries, and a way to compare
+results.
+
+1
+
+Pick 3 configurations to test (e.g. 200/0, 400/50, 600/100 — size/overlap in tokens)
+
+2
+
+Re-index the same source with each configuration
+
+3
+
+Run the same 5 test queries against all three indexes
+
+4
+
+Score each result set for relevance and compare
+
+DAY 2 · AI CLINICAL DECISION SUPPORT LITE HACKATHON
+
+15
+
+M O D U L E 2 — L O G Y O U R R E S U LT S
+
+A Log Template You Can Copy Now
+Chunk Size
+
+Overlap
+
+Avg. Relevance (1–5)
+
+Notes
+
+200 tokens
+
+0
+
+2.8
+
+Fragments tables mid-row
+
+400 tokens
+
+50
+
+4.1
+
+Best balance so far
+
+600 tokens
+
+100
+
+3.4
+
+Dilutes specific recommendations
+
+Sample data shown for illustration — replace with your own team's results.
+
+DAY 2 · AI CLINICAL DECISION SUPPORT LITE HACKATHON
+
+16
+
+[
+
+MODULE 3
+
+Embedding Model Evaluation
+
+]
+
+Choosing your model with evidence, not vibes
+
+DAY 2 · AI CLINICAL DECISION SUPPORT LITE HACKATHON
+
+17
+
+MODULE 3 — GROUND TRUTH
+
+Build a Test Set Before You Judge Anything
+A test set is 5–10 realistic clinical questions, each paired with the chunk(s) you already know should be retrieved. Without this,
+“better retrieval” is just an opinion.
+
+Example Test Case
+
+Query:
+
+“What is the recommended screening interval for breast cancer in average-risk women?”
+
+Expected chunk:
+
+USPSTF, Section 3.2, Page 7
+
+Pass condition:
+
+Expected chunk appears in the top-k results
+
+A ready-made CSV template is bundled in your starter kit — duplicate it and fill it in rather than building from scratch. See next slide.
+DAY 2 · AI CLINICAL DECISION SUPPORT LITE HACKATHON
+
+18
+
+MODULE 3 — PROVIDED FOR YOU
+
+eval/Day2_Evaluation_Test_Set.csv
+8 questions with verified expected sources against the bundled WHO guideline — including one deliberate out-of-scope question to test
+refusal. Duplicate it, run each question, fill in the last three columns.
+Question
+
+Expected Source
+
+What BP threshold should trigger starting medication?
+
+Recommendation 1, Page 3
+
+What is the target BP for a patient with known CVD?
+
+Section 3.6, Page 9
+
+Can nurses or pharmacists prescribe treatment?
+
+Section 3.8, Page 10
+
+What's the recommended breast cancer screening interval?
+
+Not covered — expect refusal
+
+Found?
+
+P@k
+
+All 8 rows and page references were verified directly against the bundled PDF — not guessed.
+
+DAY 2 · AI CLINICAL DECISION SUPPORT LITE HACKATHON
+
+19
+
+MODULE 3 — THE METRIC
+
+Retrieval Precision@k, in Plain Terms
+
+Precision@k = (relevant chunks in top-k) ÷ k
+
+Example: you retrieve k=5 chunks for a query, and 3 of them are genuinely relevant to the answer. Precision@5 = 3 / 5 = 0.60.
+Run this across your whole test set and average the scores — that single number is what you'll use to compare embedding models and
+chunking configurations.
+
+DAY 2 · AI CLINICAL DECISION SUPPORT LITE HACKATHON
+
+20
+
+M O D U L E 3 — H E A D -T O - H E A D
+
+Benchmark at Least Two Models
+Model
+
+Avg. Precision@5
+
+Latency
+
+Notes
+
+OpenAI text-embedding-3
+
+0.72
+
+Fast (API)
+
+Strong general performance
+
+Cohere embed-v3
+
+0.68
+
+Fast (API)
+
+Competitive, good on mixed phrasing
+
+sentence-transformers (local)
+
+0.61
+
+Depends on hardware
+
+Free, but needs local tuning
+
+Sample numbers for illustration — your judges will ask for your team's actual scores.
+
+DAY 2 · AI CLINICAL DECISION SUPPORT LITE HACKATHON
+
+21
+
+[
+
+MODULE 4
+
+Explainability
+
+]
+
+If a clinician can't see the evidence, they won't trust the answer
+
+DAY 2 · AI CLINICAL DECISION SUPPORT LITE HACKATHON
+
+22
+
+M O D U L E 4 — W H Y I T M AT T E R S
+
+Trust Is Built Before Generation Happens
+Judges — and real clinicians — need to see what your system found before it answers. This isn't a nice-to-have UI feature; it's how a
+black-box model becomes an auditable tool.
+
+Debuggability
+
+Clinical trust
+
+Judge visibility
+
+You instantly see if retrieval — not generation
+— is the problem
+
+A clinician can verify the source before acting
+on a recommendation
+
+Retrieval Quality (30 pts) is easiest to
+demonstrate when it's visible
+
+DAY 2 · AI CLINICAL DECISION SUPPORT LITE HACKATHON
+
+23
+
+M O D U L E 4 — W H AT T O B U I L D
+
+The Minimum Viable Explainability View
+It doesn't need to be pretty today — it needs to show three things for every query:
+
+1
+
+The exact text of each retrieved chunk, in ranked order
+
+2
+
+The similarity score for each chunk
+
+3
+
+The source metadata (document, section, page) for each chunk
+
+A console log or a bare Streamlit table is enough for Day 2 — polish comes on Day 5.
+
+DAY 2 · AI CLINICAL DECISION SUPPORT LITE HACKATHON
+
+24
+
+PROVIDED FOR YOU — MAKE IT VERIFIABLE
+
+Two Tools to Keep Your Numbers Honest
+
+templates/Day2_Retrieval_Scorecard_Template.xlsx
+
+reference/Day2_Facilitator_SpotCheck_Protocol.pdf
+
+A working spreadsheet with live formulas — mark each retrieved chunk
+0/1 relevant, and Precision@5 plus your team average calculate
+automatically. Conditional formatting flags weak questions in red.
+
+Mandatory: a facilitator personally verifies at least one real query per
+team before end of day. Self-reported numbers can drift — this confirms
+yours reflect something that actually happened.
+
+DAY 2 · AI CLINICAL DECISION SUPPORT LITE HACKATHON
+
+25
+
+B E F O R E Y O U S TA R T B U I L D I N G
+
+Day 2 Competition Checklist
+✓
+
+Top-k value chosen and justified
+
+✓
+
+Precision@k computed for at least two embedding models
+
+✓
+
+Chunk size / overlap experiment run and logged
+
+✓
+
+Retrieval scores logged and compared
+
+✓
+
+5–10 question test set built with expected chunks
+
+✓
+
+Retrieved chunks visible before generation (even in a basic UI)
+
+DAY 2 · AI CLINICAL DECISION SUPPORT LITE HACKATHON
+
+26
+
+L E A R N F R O M PA S T C O H O R T S
+
+Common Day 2 Pitfalls to Avoid
+⚠
+
+Tuning without a test set
+
+⚠
+
+Changing k or chunk size based on gut feeling, not measured
+precision
+
+⚠
+
+Comparing on 1 metric alone
+Ignoring latency and cost when only precision looks good
+
+DAY 2 · AI CLINICAL DECISION SUPPORT LITE HACKATHON
+
+Cherry-picking queries
+Testing only easy questions that any configuration would get right
+
+⚠
+
+Hiding retrieval from the demo
+Only showing the final answer, never the evidence behind it
+
+27
+
+DEFINITION OF DONE
+
+What “Done” Looks Like at 18:00
+1
+
+A tuned top-k and chunking configuration backed by logged experiment results
+
+2
+
+Precision@k scores for at least two embedding models, with a documented choice
+
+3
+
+A basic explainability view showing retrieved chunks, scores, and citations
+
+4
+
+Confidence that tomorrow's generation work has trustworthy, provably-good retrieval underneath it
+
+DAY 2 · AI CLINICAL DECISION SUPPORT LITE HACKATHON
+
+28
+
+[
+
+From Tuned to Trusted
+Training closes at 12:00 — the competition clock starts immediately after.
+Questions? Find your Module trainer before you head to your team table.
+
+AI Clinical Decision Support Lite Hackathon · Day 2 · Instant
+
+]
+
+

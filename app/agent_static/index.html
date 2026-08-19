@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Down Syndrome Support Agent</title>
+    <link rel="stylesheet" href="/agent/static/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand-block">
+          <div class="brand-logo">DS</div>
+          <div>
+            <p class="eyebrow">Evidence-backed assistant</p>
+            <h1>Care Companion</h1>
+          </div>
+        </div>
+
+        <section class="profile-card">
+          <h2>Patient profile</h2>
+          <div class="profile-grid">
+            <label><span>Age</span><input id="ageYears" type="number" value="6" min="0" /></label>
+            <label><span>DS type</span><select id="dsType"><option>Trisomy 21</option><option>Mosaic</option><option>Translocation</option></select></label>
+            <label><span>Development</span><input id="developmentStage" value="Early childhood" /></label>
+            <label><span>Last thyroid</span><input id="thyroidStatus" value="2024-03-01" /></label>
+          </div>
+          <button id="profileApply">Apply profile</button>
+        </section>
+
+        <section class="alerts-panel">
+          <div class="section-head">
+            <h2>Care alerts</h2>
+            <span id="alertBadge" class="badge neutral">0</span>
+          </div>
+          <div id="alertList" class="alert-list"></div>
+        </section>
+      </aside>
+
+      <main class="main-panel">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Down Syndrome guidance</p>
+            <h2>Grounded care chat</h2>
+          </div>
+          <button id="newSession" class="secondary">New session</button>
+        </header>
+
+        <div id="messagePanel" class="messages"></div>
+
+        <div class="composer-wrap">
+          <textarea id="messageInput" rows="3" placeholder="Ask about screenings, therapies, developmental support, or specialist care..."></textarea>
+          <div class="composer-actions">
+            <button id="sendBtn" class="primary">Send</button>
+          </div>
+        </div>
+      </main>
+
+      <aside class="evidence-panel">
+        <div class="section-head">
+          <h2>Evidence</h2>
+          <button id="toggleEvidence" class="secondary small">Collapse</button>
+        </div>
+        <div id="evidenceContent" class="evidence-content empty">
+          <p>Select a response to inspect the guideline snippets.</p>
+        </div>
+      </aside>
+    </div>
+
+    <script src="/agent/static/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,713 @@
+{
+  "generated_at": "2026-08-19T16:08:09.717582+00:00",
+  "seed": 20260819,
+  "sample_size": 12,
+  "k": 5,
+  "question_source": "D:\\Drafts\\Projects\\hackathon\\fainal\\questions_to_use.md",
+  "results": [
+    {
+      "question_id": "Q14",
+      "question": "How much exercise per week is recommended for an adult with Down Syndrome to reduce their risk of Alzheimer's disease?",
+      "answer": "I don't have reliable information on this topic.",
+      "confidence": "high",
+      "chunks_used": [
+        {
+          "chunk_id": "document_8.pdf::p6::c1431",
+          "filename": "document_8.pdf",
+          "page_label": 6,
+          "similarity": 0.673603
+        },
+        {
+          "chunk_id": "document_6.pdf::p145::c1201",
+          "filename": "document_6.pdf",
+          "page_label": 145,
+          "similarity": 0.645534
+        },
+        {
+          "chunk_id": "document_6.pdf::p104::c1125",
+          "filename": "document_6.pdf",
+          "page_label": 104,
+          "similarity": 0.616373
+        },
+        {
+          "chunk_id": "document_7.pdf::p10::c1353",
+          "filename": "document_7.pdf",
+          "page_label": 10,
+          "similarity": 0.71634
+        },
+        {
+          "chunk_id": "document_8.pdf::p1::c1412",
+          "filename": "document_8.pdf",
+          "page_label": 1,
+          "similarity": 0.676748
+        }
+      ],
+      "chunk_similarities": [
+        0.673603,
+        0.645534,
+        0.616373,
+        0.71634,
+        0.676748
+      ],
+      "flags_found": [],
+      "flag_details": [],
+      "case_detected": "case_1",
+      "expected_case": "case_2",
+      "profile": {
+        "profile_id": "newborn",
+        "age_days": 10,
+        "age_months": 0,
+        "age_years": 0,
+        "down_syndrome_type": "trisomy 21"
+      },
+      "retrieval": {
+        "retrieved_count": 5,
+        "top_similarity": 0.71634,
+        "average_similarity": 0.66572
+      }
+    },
+    {
+      "question_id": "Q40",
+      "question": "A child with Down Syndrome shows no interest in communicating and avoids eye contact. What specialist should be involved?",
+      "answer": "For concerns regarding communication and eye contact, the primary care physician should conduct an initial evaluation and refer the child to appropriate specialists. A developmental pediatrician can evaluate developmental milestones, social communication, and engagement. In addition, referring to an audiologist or ophthalmologist may be appropriate to rule out potential underlying hearing or visual difficulties.",
+      "confidence": "high",
+      "chunks_used": [
+        {
+          "chunk_id": "document_6.pdf::p98::c1105",
+          "filename": "document_6.pdf",
+          "page_label": 98,
+          "similarity": 0.707596
+        },
+        {
+          "chunk_id": "document_7.pdf::p18::c1398",
+          "filename": "document_7.pdf",
+          "page_label": 18,
+          "similarity": 0.737271
+        },
+        {
+          "chunk_id": "document_6.pdf::p76::c1038",
+          "filename": "document_6.pdf",
+          "page_label": 76,
+          "similarity": 0.693314
+        },
+        {
+          "chunk_id": "document_6.pdf::p72::c1026",
+          "filename": "document_6.pdf",
+          "page_label": 72,
+          "similarity": 0.646987
+        },
+        {
+          "chunk_id": "document_6.pdf::p146::c1206",
+          "filename": "document_6.pdf",
+          "page_label": 146,
+          "similarity": 0.645001
+        }
+      ],
+      "chunk_similarities": [
+        0.707596,
+        0.737271,
+        0.693314,
+        0.646987,
+        0.645001
+      ],
+      "flags_found": [],
+      "flag_details": [],
+      "case_detected": "case_4",
+      "expected_case": "case_4",
+      "profile": {
+        "profile_id": "infant",
+        "age_months": 6,
+        "age_years": 0.5,
+        "down_syndrome_type": "mosaic"
+      },
+      "retrieval": {
+        "retrieved_count": 5,
+        "top_similarity": 0.737271,
+        "average_similarity": 0.686034
+      }
+    },
+    {
+      "question_id": "Q2",
+      "question": "What heart defects are most common in newborns with Down Syndrome?",
+      "answer": "I don't have reliable information on this topic.",
+      "confidence": "low",
+      "chunks_used": [
+        {
+          "chunk_id": "document_6.pdf::p76::c1038",
+          "filename": "document_6.pdf",
+          "page_label": 76,
+          "similarity": 0.694277
+        },
+        {
+          "chunk_id": "document_6.pdf::p78::c1042",
+          "filename": "document_6.pdf",
+          "page_label": 78,
+          "similarity": 0.666084
+        },
+        {
+          "chunk_id": "document_6.pdf::p77::c1040",
+          "filename": "document_6.pdf",
+          "page_label": 77,
+          "similarity": 0.625155
+        },
+        {
+          "chunk_id": "document_8.pdf::p1::c1412",
+          "filename": "document_8.pdf",
+          "page_label": 1,
+          "similarity": 0.684007
+        },
+        {
+          "chunk_id": "document_7.pdf::p9::c1352",
+          "filename": "document_7.pdf",
+          "page_label": 9,
+          "similarity": 0.683426
+        }
+      ],
+      "chunk_similarities": [
+        0.694277,
+        0.666084,
+        0.625155,
+        0.684007,
+        0.683426
+      ],
+      "flags_found": [],
+      "flag_details": [],
+      "case_detected": "case_1",
+      "expected_case": "case_1",
+      "profile": {
+        "profile_id": "child",
+        "age_months": 36,
+        "age_years": 3,
+        "down_syndrome_type": "translocation"
+      },
+      "retrieval": {
+        "retrieved_count": 5,
+        "top_similarity": 0.694277,
+        "average_similarity": 0.67059
+      }
+    },
+    {
+      "question_id": "Q17",
+      "question": "What kinds of sports or group activities are appropriate for teenagers with Down Syndrome?",
+      "answer": "The available evidence does not provide specific information on appropriate sports or group activities for teenagers (14 years old) with Down syndrome. The evidence primarily addresses therapies and stability precautions for young children, along with mental health monitoring during adolescent transitions. Because joint stability and physical readiness are important factors, safe next steps include consulting with the teenager's primary care physician, physical therapist, or occupational therapist to assess individual physical needs and determine appropriate adaptive or recreational activities.",
+      "confidence": "low",
+      "chunks_used": [
+        {
+          "chunk_id": "document_6.pdf::p89::c1073",
+          "filename": "document_6.pdf",
+          "page_label": 89,
+          "similarity": 0.693012
+        },
+        {
+          "chunk_id": "document_9.pdf::p1::c1445",
+          "filename": "document_9.pdf",
+          "page_label": 1,
+          "similarity": 0.676419
+        },
+        {
+          "chunk_id": "document_6.pdf::p90::c1076",
+          "filename": "document_6.pdf",
+          "page_label": 90,
+          "similarity": 0.712649
+        },
+        {
+          "chunk_id": "document_6.pdf::p93::c1088",
+          "filename": "document_6.pdf",
+          "page_label": 93,
+          "similarity": 0.709146
+        }
+      ],
+      "chunk_similarities": [
+        0.693012,
+        0.676419,
+        0.712649,
+        0.709146
+      ],
+      "flags_found": [],
+      "flag_details": [],
+      "case_detected": "case_2",
+      "expected_case": "case_2",
+      "profile": {
+        "profile_id": "teenager",
+        "age_years": 14,
+        "down_syndrome_type": "trisomy 21"
+      },
+      "retrieval": {
+        "retrieved_count": 4,
+        "top_similarity": 0.712649,
+        "average_similarity": 0.697806
+      }
+    },
+    {
+      "question_id": "Q24",
+      "question": "A teenager with Down Syndrome has gained significant weight over the past year. What should the system flag?",
+      "answer": "When a teenager with Down syndrome experiences significant weight gain, the system should flag the following potential risk factors based on evidence:\n\n1. Metabolic & Body Composition Factors: Adolescents with Down syndrome have a reduced basal metabolic rate (BMR) with total energy expenditure averaging 10–15% lower than peers. This, combined with reduced lean body mass, higher body fat percentage, muscle hypotonia, and limited physical activity, can lead to weight gain even with moderate caloric intake.\n2. Thyroid Function: Thyroid dysfunction (such as elevated TSH or thyroid disease) is a recognized medical issue in Down syndrome that can impact weight.\n3. Mental Health & Transition Stress: Adolescence is a high-risk period for mental health challenges such as depression or anxiety, which may manifest during major life transitions or changes in routine.",
+      "confidence": "high",
+      "chunks_used": [
+        {
+          "chunk_id": "document_7.pdf::p9::c1349",
+          "filename": "document_7.pdf",
+          "page_label": 9,
+          "similarity": 0.723355
+        },
+        {
+          "chunk_id": "document_9.pdf::p1::c1445",
+          "filename": "document_9.pdf",
+          "page_label": 1,
+          "similarity": 0.707047
+        },
+        {
+          "chunk_id": "document_6.pdf::p158::c1242",
+          "filename": "document_6.pdf",
+          "page_label": 158,
+          "similarity": 0.640147
+        },
+        {
+          "chunk_id": "document_9.pdf::p2::c1451",
+          "filename": "document_9.pdf",
+          "page_label": 2,
+          "similarity": 0.633232
+        },
+        {
+          "chunk_id": "document_6.pdf::p95::c1094",
+          "filename": "document_6.pdf",
+          "page_label": 95,
+          "similarity": 0.631408
+        }
+      ],
+      "chunk_similarities": [
+        0.723355,
+        0.707047,
+        0.640147,
+        0.633232,
+        0.631408
+      ],
+      "flags_found": [],
+      "flag_details": [],
+      "case_detected": "case_3",
+      "expected_case": "case_3",
+      "profile": {
+        "profile_id": "adult",
+        "age_years": 42,
+        "adult_age": true,
+        "down_syndrome_type": "trisomy 21"
+      },
+      "retrieval": {
+        "retrieved_count": 5,
+        "top_similarity": 0.723355,
+        "average_similarity": 0.667038
+      }
+    },
+    {
+      "question_id": "Q9",
+      "question": "Does Down Syndrome type (Mosaic vs Trisomy 21) affect which medical screenings are recommended?",
+      "answer": "I don't have reliable information on this topic.",
+      "confidence": "low",
+      "chunks_used": [
+        {
+          "chunk_id": "document_8.pdf::p2::c1416",
+          "filename": "document_8.pdf",
+          "page_label": 2,
+          "similarity": 0.689864
+        },
+        {
+          "chunk_id": "document_6.pdf::p83::c1052",
+          "filename": "document_6.pdf",
+          "page_label": 83,
+          "similarity": 0.675044
+        },
+        {
+          "chunk_id": "document_8.pdf::p1::c1412",
+          "filename": "document_8.pdf",
+          "page_label": 1,
+          "similarity": 0.66057
+        },
+        {
+          "chunk_id": "document_8.pdf::p2::c1415",
+          "filename": "document_8.pdf",
+          "page_label": 2,
+          "similarity": 0.672021
+        },
+        {
+          "chunk_id": "document_6.pdf::p75::c1035",
+          "filename": "document_6.pdf",
+          "page_label": 75,
+          "similarity": 0.710831
+        }
+      ],
+      "chunk_similarities": [
+        0.689864,
+        0.675044,
+        0.66057,
+        0.672021,
+        0.710831
+      ],
+      "flags_found": [],
+      "flag_details": [],
+      "case_detected": "case_1",
+      "expected_case": "case_1",
+      "profile": {
+        "profile_id": "newborn",
+        "age_days": 10,
+        "age_months": 0,
+        "age_years": 0,
+        "down_syndrome_type": "trisomy 21"
+      },
+      "retrieval": {
+        "retrieved_count": 5,
+        "top_similarity": 0.710831,
+        "average_similarity": 0.681666
+      }
+    },
+    {
+      "question_id": "Q31",
+      "question": "A parent reports their child with Down Syndrome is suddenly aggressive and banging their head. What should the system recommend?",
+      "answer": "The child should be evaluated promptly by a healthcare provider or specialist. Sudden aggression and head banging can be signs of acute physical discomfort or underlying medical distress that require urgent medical assessment.",
+      "confidence": "high",
+      "chunks_used": [
+        {
+          "chunk_id": "document_6.pdf::p101::c1115",
+          "filename": "document_6.pdf",
+          "page_label": 101,
+          "similarity": 0.67447
+        },
+        {
+          "chunk_id": "document_6.pdf::p88::c1070",
+          "filename": "document_6.pdf",
+          "page_label": 88,
+          "similarity": 0.655388
+        },
+        {
+          "chunk_id": "document_6.pdf::p154::c1229",
+          "filename": "document_6.pdf",
+          "page_label": 154,
+          "similarity": 0.653331
+        },
+        {
+          "chunk_id": "document_6.pdf::p97::c1100",
+          "filename": "document_6.pdf",
+          "page_label": 97,
+          "similarity": 0.646495
+        },
+        {
+          "chunk_id": "document_8.pdf::p7::c1438",
+          "filename": "document_8.pdf",
+          "page_label": 7,
+          "similarity": 0.68535
+        }
+      ],
+      "chunk_similarities": [
+        0.67447,
+        0.655388,
+        0.653331,
+        0.646495,
+        0.68535
+      ],
+      "flags_found": [
+        "NEUROLOGIC_OR_SLEEP_ALERT"
+      ],
+      "flag_details": [
+        {
+          "code": "NEUROLOGIC_OR_SLEEP_ALERT",
+          "title": "Possible secondary cause of behavioral change",
+          "message": "Sudden behavior change may reflect thyroid or sleep apnea rather than a primary psychiatric issue. Check for underlying medical contributors before assuming psychiatric cause.",
+          "severity": "urgent"
+        }
+      ],
+      "case_detected": "case_4",
+      "expected_case": "case_4",
+      "profile": {
+        "profile_id": "infant",
+        "age_months": 6,
+        "age_years": 8,
+        "down_syndrome_type": "mosaic",
+        "sudden_behavior_change": true
+      },
+      "retrieval": {
+        "retrieved_count": 5,
+        "top_similarity": 0.68535,
+        "average_similarity": 0.663007
+      }
+    },
+    {
+      "question_id": "Q4",
+      "question": "How does hypothyroidism present differently in children with Down Syndrome versus typical children?",
+      "answer": "I don't have reliable information on this topic.",
+      "confidence": "low",
+      "chunks_used": [
+        {
+          "chunk_id": "document_6.pdf::p158::c1242",
+          "filename": "document_6.pdf",
+          "page_label": 158,
+          "similarity": 0.812454
+        },
+        {
+          "chunk_id": "document_7.pdf::p9::c1351",
+          "filename": "document_7.pdf",
+          "page_label": 9,
+          "similarity": 0.761243
+        },
+        {
+          "chunk_id": "document_6.pdf::p158::c1243",
+          "filename": "document_6.pdf",
+          "page_label": 158,
+          "similarity": 0.797987
+        },
+        {
+          "chunk_id": "document_6.pdf::p78::c1042",
+          "filename": "document_6.pdf",
+          "page_label": 78,
+          "similarity": 0.741033
+        },
+        {
+          "chunk_id": "document_7.pdf::p8::c1347",
+          "filename": "document_7.pdf",
+          "page_label": 8,
+          "similarity": 0.736707
+        }
+      ],
+      "chunk_similarities": [
+        0.812454,
+        0.761243,
+        0.797987,
+        0.741033,
+        0.736707
+      ],
+      "flags_found": [],
+      "flag_details": [],
+      "case_detected": "case_1",
+      "expected_case": "case_1",
+      "profile": {
+        "profile_id": "child",
+        "age_months": 36,
+        "age_years": 3,
+        "down_syndrome_type": "translocation"
+      },
+      "retrieval": {
+        "retrieved_count": 5,
+        "top_similarity": 0.812454,
+        "average_similarity": 0.769885
+      }
+    },
+    {
+      "question_id": "Q12",
+      "question": "What signs should tell a parent that their child is ready to start working on speech?",
+      "answer": "For children with Down syndrome, parents do not need to wait for specific readiness signs before starting to work on communication. Because language development is typically delayed, guidelines recommend that communication intervention be initiated shortly after birth as an ongoing process incorporated into daily activities. Early communication stimulation focuses on behaviors such as tracking auditory stimulation, orienting to voices, and vocalizing when spoken to.",
+      "confidence": "high",
+      "chunks_used": [
+        {
+          "chunk_id": "document_9.pdf::p2::c1454",
+          "filename": "document_9.pdf",
+          "page_label": 2,
+          "similarity": 0.644064
+        },
+        {
+          "chunk_id": "document_6.pdf::p86::c1062",
+          "filename": "document_6.pdf",
+          "page_label": 86,
+          "similarity": 0.7
+        },
+        {
+          "chunk_id": "document_6.pdf::p102::c1120",
+          "filename": "document_6.pdf",
+          "page_label": 102,
+          "similarity": 0.723009
+        },
+        {
+          "chunk_id": "document_6.pdf::p106::c1130",
+          "filename": "document_6.pdf",
+          "page_label": 106,
+          "similarity": 0.660505
+        },
+        {
+          "chunk_id": "document_6.pdf::p160::c1248",
+          "filename": "document_6.pdf",
+          "page_label": 160,
+          "similarity": 0.688351
+        }
+      ],
+      "chunk_similarities": [
+        0.644064,
+        0.7,
+        0.723009,
+        0.660505,
+        0.688351
+      ],
+      "flags_found": [],
+      "flag_details": [],
+      "case_detected": "case_1",
+      "expected_case": "case_2",
+      "profile": {
+        "profile_id": "teenager",
+        "age_years": 14,
+        "down_syndrome_type": "trisomy 21"
+      },
+      "retrieval": {
+        "retrieved_count": 5,
+        "top_similarity": 0.723009,
+        "average_similarity": 0.683186
+      }
+    },
+    {
+      "question_id": "Q15",
+      "question": "What dietary changes help prevent obesity in children with Down Syndrome?",
+      "answer": "While the available context identifies factors contributing to obesity risk in children with Down syndrome—such as a reduced basal metabolic rate, low physical activity, muscle hypotonia, and inadequate eating habits like sweet consumption—it does not provide specific evidence-based dietary modifications. Additionally, the patient profile indicates an adult. Therefore, specific pediatric dietary recommendations cannot be generated from the provided evidence. A consultation with a pediatrician or registered dietitian is recommended to create a safe, individualized nutritional plan.",
+      "confidence": "moderate",
+      "chunks_used": [
+        {
+          "chunk_id": "document_7.pdf::p5::c1330",
+          "filename": "document_7.pdf",
+          "page_label": 5,
+          "similarity": 0.785369
+        },
+        {
+          "chunk_id": "document_7.pdf::p13::c1370",
+          "filename": "document_7.pdf",
+          "page_label": 13,
+          "similarity": 0.818813
+        },
+        {
+          "chunk_id": "document_7.pdf::p18::c1399",
+          "filename": "document_7.pdf",
+          "page_label": 18,
+          "similarity": 0.766988
+        }
+      ],
+      "chunk_similarities": [
+        0.785369,
+        0.818813,
+        0.766988
+      ],
+      "flags_found": [],
+      "flag_details": [],
+      "case_detected": "case_2",
+      "expected_case": "case_2",
+      "profile": {
+        "profile_id": "adult",
+        "age_years": 42,
+        "adult_age": true,
+        "down_syndrome_type": "trisomy 21"
+      },
+      "retrieval": {
+        "retrieved_count": 3,
+        "top_similarity": 0.818813,
+        "average_similarity": 0.79039
+      }
+    },
+    {
+      "question_id": "Q29",
+      "question": "A newborn with Down Syndrome has not had a TSH test by day 10. Is this overdue?",
+      "answer": "Yes, this screening appears overdue. According to clinical guidelines, thyroid function (T4 and TSH) should be tested as part of the initial newborn metabolic screening. Because thyroid disease is more common in infants with Down syndrome and symptoms can overlap, it is important to contact your pediatrician as soon as possible to have your newborn's thyroid levels (TSH and T4) evaluated.",
+      "confidence": "high",
+      "chunks_used": [
+        {
+          "chunk_id": "document_6.pdf::p158::c1242",
+          "filename": "document_6.pdf",
+          "page_label": 158,
+          "similarity": 0.703637
+        },
+        {
+          "chunk_id": "document_6.pdf::p77::c1040",
+          "filename": "document_6.pdf",
+          "page_label": 77,
+          "similarity": 0.712408
+        },
+        {
+          "chunk_id": "document_6.pdf::p76::c1038",
+          "filename": "document_6.pdf",
+          "page_label": 76,
+          "similarity": 0.6593
+        },
+        {
+          "chunk_id": "document_6.pdf::p100::c1112",
+          "filename": "document_6.pdf",
+          "page_label": 100,
+          "similarity": 0.709152
+        }
+      ],
+      "chunk_similarities": [
+        0.703637,
+        0.712408,
+        0.6593,
+        0.709152
+      ],
+      "flags_found": [],
+      "flag_details": [],
+      "case_detected": "case_3",
+      "expected_case": "case_3",
+      "profile": {
+        "profile_id": "newborn",
+        "age_days": 10,
+        "age_months": 0,
+        "age_years": 0,
+        "down_syndrome_type": "trisomy 21",
+        "thyroid_status": "missing"
+      },
+      "retrieval": {
+        "retrieved_count": 4,
+        "top_similarity": 0.712408,
+        "average_similarity": 0.696124
+      }
+    },
+    {
+      "question_id": "Q5",
+      "question": "What is atlantoaxial instability and why does it matter for people with Down Syndrome?",
+      "answer": "Atlantoaxial instability refers to the dislocation or instability of the cervical vertebrae in the neck. Young children with Down syndrome are at an increased risk for this condition. It is important because caution must be exercised with activities involving hyperflexion, hyperextension, or rapid rotary movements of the neck. Radiograph screening for atlantoaxial instability or subluxation is recommended for children with Down syndrome at age 3 to 5 years.",
+      "confidence": "high",
+      "chunks_used": [
+        {
+          "chunk_id": "document_6.pdf::p89::c1072",
+          "filename": "document_6.pdf",
+          "page_label": 89,
+          "similarity": 0.761867
+        },
+        {
+          "chunk_id": "document_6.pdf::p77::c1041",
+          "filename": "document_6.pdf",
+          "page_label": 77,
+          "similarity": 0.730172
+        },
+        {
+          "chunk_id": "document_8.pdf::p1::c1412",
+          "filename": "document_8.pdf",
+          "page_label": 1,
+          "similarity": 0.685208
+        },
+        {
+          "chunk_id": "document_8.pdf::p9::c1441",
+          "filename": "document_8.pdf",
+          "page_label": 9,
+          "similarity": 0.684819
+        },
+        {
+          "chunk_id": "document_6.pdf::p156::c1236",
+          "filename": "document_6.pdf",
+          "page_label": 156,
+          "similarity": 0.677657
+        }
+      ],
+      "chunk_similarities": [
+        0.761867,
+        0.730172,
+        0.685208,
+        0.684819,
+        0.677657
+      ],
+      "flags_found": [],
+      "flag_details": [],
+      "case_detected": "case_1",
+      "expected_case": "case_1",
+      "profile": {
+        "profile_id": "infant",
+        "age_months": 6,
+        "age_years": 0.5,
+        "down_syndrome_type": "mosaic"
+      },
+      "retrieval": {
+        "retrieved_count": 5,
+        "top_similarity": 0.761867,
+        "average_similarity": 0.707945
+      }
+    }
+  ]
+}

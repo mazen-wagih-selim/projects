@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Retrieval Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Outfit:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">RAG · ingestion + retrieval</p>
+          <h1>Retrieval Lab</h1>
+        </div>
+        <div id="indexBadge" class="badge">No index</div>
+      </header>
+
+      <main class="layout">
+        <aside class="panel params">
+          <h2>Pipeline parameters</h2>
+          <p class="hint">
+            These settings rebuild Chroma from every PDF in <code>data/</code>.
+          </p>
+
+          <label for="embeddingModel">Embedding model</label>
+          <select id="embeddingModel"></select>
+          <p id="embeddingNote" class="note"></p>
+
+          <label for="chunkMethod">Chunk methodology</label>
+          <select id="chunkMethod"></select>
+          <p id="chunkNote" class="note"></p>
+
+          <label class="range-label">
+            <span>Chunk size</span>
+            <strong id="chunkSizeValue">800</strong>
+          </label>
+          <input id="chunkSize" type="range" min="100" max="3000" step="50" />
+
+          <label class="range-label">
+            <span>Chunk overlap</span>
+            <strong id="chunkOverlapValue">80</strong>
+          </label>
+          <input id="chunkOverlap" type="range" min="50" max="100" step="5" />
+
+          <label class="range-label">
+            <span>k chunks</span>
+            <strong id="kValue">5</strong>
+          </label>
+          <input id="kChunks" type="range" min="1" max="20" step="1" />
+          <p class="note">k is used when you hit Find. Process does not need it.</p>
+
+          <button id="processBtn" class="primary" type="button">Process</button>
+          <div id="progressWrap" class="progress-wrap hidden">
+            <div class="progress-bar"><span id="progressFill"></span></div>
+            <p id="progressText">Starting…</p>
+          </div>
+          <div id="indexMeta" class="meta-box"></div>
+        </aside>
+
+        <section class="panel results">
+          <h2>Query the index</h2>
+          <form id="queryForm" class="query-row">
+            <input
+              id="queryInput"
+              type="text"
+              placeholder="Enter a query and hit Find"
+              autocomplete="off"
+              required
+            />
+            <button id="findBtn" type="submit" disabled>Find</button>
+          </form>
+          <p id="queryError" class="error hidden"></p>
+
+          <div id="emptyState" class="empty">
+            Process the PDFs first, then search the Chroma index.
+          </div>
+
+          <div id="metrics" class="metrics hidden">
+            <article>
+              <span>Retrieved chunks</span>
+              <strong id="metricCount">0</strong>
+            </article>
+            <article>
+              <span>Top similarity</span>
+              <strong id="metricTop">0</strong>
+            </article>
+            <article>
+              <span>Average similarity</span>
+              <strong id="metricAvg">0</strong>
+            </article>
+          </div>
+
+          <div id="chunkList" class="chunk-list"></div>
+        </section>
+      </main>
+    </div>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
